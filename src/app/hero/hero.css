@@ -1,0 +1,55 @@
+.main {
+    border: 2px solid blue;
+    margin: 3px;
+}
+.hero {
+    position: relative;
+    height: 400px;
+    background: url('/imgUni/img\ u2.jpeg') center/cover;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 500px;
+}
+
+.hero h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+.buttons {
+    margin-top: 20px;
+}
+
+.btn-red {
+    background: red;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    margin-right: 10px;
+}
+
+.btn-white {
+    background: white;
+    color: black;
+    padding: 10px 15px;
+    border: none;
+}
